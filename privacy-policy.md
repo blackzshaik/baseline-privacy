@@ -3,7 +3,7 @@
 **Effective Date:** December 10, 2026  
 **App Name:** Baseline: Private Lab Vault (`com.blackzshaik.baseline`)  
 **Developer:** Blackzshaik  
-**Contact:** `[YOUR_SUPPORT_EMAIL]` *(replace with your Google Play Console developer email before publishing)*
+**Contact:** `blackzshaik@gmail.com`
 
 ---
 
@@ -57,7 +57,7 @@ Because Baseline stores your health vault exclusively on your device:
 - You can delete individual lab reports, biomarker entries, or entire family profiles at any time directly inside the app.
 - Uninstalling Baseline from your device permanently deletes the encrypted local database and all stored lab records.
 - If you have exported encrypted `.baseline` backup files or Doctor PDFs to your own storage, you control and can delete those files directly.
-- For any support emails you have sent us, you may request deletion by emailing `[YOUR_SUPPORT_EMAIL]`.
+- For any support emails you have sent us, you may request deletion by emailing `blackzshaik@gmail.com`.
 
 ---
 
@@ -77,5 +77,5 @@ We may update this Privacy Policy from time to time (for example, when adding op
 
 If you have any questions about this Privacy Policy or how Baseline protects your privacy, please contact us at:
 
-- **Email:** `[YOUR_SUPPORT_EMAIL]`
+- **Email:** `blackzshaik@gmail.com`
 - **App Package:** `com.blackzshaik.baseline`
