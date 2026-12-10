@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Baseline (Private Family Lab Vault)</title>
+  <style>
+    :root {
+      --bg: #F6F3EC;
+      --surface: #FFFEFA;
+      --primary: #1A4F52;
+      --primary-soft: #DFECEB;
+      --text: #1E1B16;
+      --muted: #5E574C;
+      --border: rgba(45, 39, 28, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 32px;
+      box-shadow: 0 6px 24px rgba(26, 79, 82, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      color: var(--primary);
+    }
+    p, li { font-size: 15px; color: var(--text); }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: var(--bg);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+    a { color: var(--primary); }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 24px 20px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Local-First Private Health Vault</span>
+    <h1>Privacy Policy — Baseline</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 10, 2026 &nbsp;•&nbsp;
+      <strong>Package:</strong> <code>com.blackzshaik.baseline</code> &nbsp;•&nbsp;
+      <strong>Contact:</strong> <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>
+    </div>
+
+    <div class="callout">
+      <strong>Plain-English Summary:</strong> Your lab PDFs, scanned images, extracted biomarker values, and family profiles <strong>never leave your device</strong>. Baseline does not require a cloud account and never uploads, sells, or trains AI models on your health data. Internet access is used strictly for standard app operations (Google Play Billing, and—where enabled—privacy-safe crash diagnostics, anonymous product analytics, and user-initiated feedback).
+    </div>
+
+    <h2>1. Health Data &amp; On-Device Storage</h2>
+    <ul>
+      <li><strong>100% On-Device Processing:</strong> PDF text extraction, OCR, password-protected PDF decryption (in memory only), and biomarker parsing run locally on your device. PDF passwords are never written to disk or transmitted.</li>
+      <li><strong>Encrypted Local Vault:</strong> Verified observations and family profiles are stored in a local database encrypted with <strong>SQLCipher (AES-256)</strong> using a key protected by the <strong>Android Keystore</strong>. Android OS cloud backup is disabled (<code>android:allowBackup="false"</code>).</li>
+      <li><strong>Explicit Verification:</strong> Every extracted value is shown alongside a cropped strip of your original report so you verify it before saving.</li>
+      <li><strong>Encrypted Local Backups (<code>.baseline</code>):</strong> Optional backups are encrypted on-device with <strong>AES-256-GCM + PBKDF2</strong> using a passphrase only you know and saved to the location you choose.</li>
+      <li><strong>Doctor-Ready PDF Exports:</strong> Generated locally on your device and shared only when you explicitly choose to share them.</li>
+    </ul>
+
+    <h2>2. Operational Services &amp; Permissions</h2>
+    <p>Baseline uses <code>android.permission.INTERNET</code> strictly for non-health operational services:</p>
+    <ul>
+      <li><strong>Google Play Billing:</strong> Subscriptions (Pro Annual) and one-time purchases (Pro Lifetime) are processed by Google Play under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Baseline never sees or stores payment card details.</li>
+      <li><strong>Crash Diagnostics (when enabled):</strong> Collects technical crash reports (OS version, app version, device model, stack traces) solely to fix stability issues. Health data, biomarker values, file names, and patient details are never included.</li>
+      <li><strong>Anonymous Product Analytics (when enabled):</strong> Collects aggregate, non-identifying app interaction counts to improve usability. Zero health metrics, lab values, or PII are ever logged.</li>
+      <li><strong>User-Initiated Feedback &amp; Alias Requests:</strong> If you email support or submit an unmapped lab test alias, we receive only the text you explicitly send.</li>
+    </ul>
+    <p><strong>Optional Device Permissions:</strong> Camera/File Picker (only when importing a report) and Biometrics (only if you enable Biometric Vault Lock via Android's BiometricPrompt API).</p>
+
+    <h2>3. Not a Medical Device</h2>
+    <p>Baseline is a personal health record organizer only. It does not provide medical advice, diagnoses, clinical interpretations, or treatment recommendations. Extracted values are compared strictly against each laboratory's own printed reference range. Always consult a qualified healthcare professional.</p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>Because all health data is stored strictly on your device, you can delete individual reports, profiles, or uninstall Baseline at any time to permanently erase all local vault data. To request deletion of any support emails you sent us, contact <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Baseline is intended for adults (18+) managing personal and family lab records and does not knowingly collect personal information from children under 13 (or the applicable age of digital consent).</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>Updates will be posted on this page with a revised Effective Date. Our core commitment—keeping your lab reports and health data strictly on-device—will never change without explicit, opt-in consent.</p>
+
+    <h2>7. Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>.</p>
+  </main>
+</body>
+</html>
